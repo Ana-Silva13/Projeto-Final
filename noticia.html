@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Define o conjunto de caracteres e ajustes de responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polícia faz operação contra o Comando Vermelho na Zona Oeste do Rio | Portal de Notícias</title>
+
+    <!-- Importa CSS externo e fontes -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho principal do site -->
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <!-- Logo do portal -->
+                <img src="logo-noticia.png" alt="Logo do Portal de Notícias, um N estilizado" class="logo-site">
+
+                <!-- Título e subtítulo do site -->
+                <div class="header-text"> 
+                    <h1>Portal de Notícias</h1>
+                    <p>Fonte da sua Notícia diária</p>
+                </div>
+            </div>
+
+            <!-- Navegação principal do site -->
+            <nav aria-label="Navegação Principal do Site">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="noticia.html" class="active" aria-current="page">Notícia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Área principal do conteúdo -->
+    <main class="container article-layout">
+        <article class="main-article">
+
+            <!-- Título e subtítulo da notícia -->
+            <h1 class="article-title">Polícia faz grande operação contra o Comando Vermelho na Zona Oeste do Rio</h1>
+            <h2 class="article-subtitle">Ação visa desarticular sistema estruturado de domínio territorial e econômico instalado na Vila Kennedy e regiões adjacentes.</h2>
+
+            <!-- Informações de autoria e data -->
+            <p class="article-meta">
+                Por: <strong class="author">Redação Polícia</strong> | Publicado em: <time datetime="2025-11-26">26 de Novembro de 2025</time>
+            </p>
+
+            <!-- Imagem em destaque com legenda -->
+            <figure class="article-image-float">
+                <img src="operacao-rj.webp" alt="Veículo blindado da polícia em operação no Rio de Janeiro" title="Operação na Zona Oeste" width="600" height="400">
+                <figcaption>Veículos de segurança em ação na Vila Kennedy. Crédito: Polícia Civil/Divulgação</figcaption>
+            </figure>
+
+            <!-- Conteúdo textual da notícia -->
+            <p>O Rio de Janeiro amanheceu sob o som de helicópteros e sirenes nesta terça-feira, com uma megaoperação da Polícia Civil e Militar direcionada ao <strong class="highlight-term">Comando Vermelho (CV)</strong>, uma das maiores facções criminosas do estado...</p>
+
+            <p>Investigações aprofundadas revelaram a existência de um complexo e sofisticado sistema...</p>
+
+            <!-- Seção de contexto com identificação âncora -->
+            <h3><a id="contexto">Contexto e Objetivos da Operação</a></h3>
+            <p>A ordem judicial prevê o cumprimento de dezenas de mandados...</p>
+
+            <p>As autoridades alertam que o número de ocorrências e possíveis confrontos pode aumentar...</p>
+
+            <!-- Linha divisória para separar conteúdo -->
+            <hr>
+
+            <!-- Glossário explicativo -->
+            <h4>Glossário de Termos Jurídicos e de Segurança</h4>
+            <dl class="glossary-list">
+                <dt>Domínio Territorial</dt>
+                <dd>Controle exercido...</dd>
+
+                <dt>Estado Paralelo</dt>
+                <dd>Organização criminosa...</dd>
+
+                <dt>Extorsão</dt>
+                <dd>Crime de constranger...</dd>
+            </dl>
+
+            <p>A força-tarefa mobilizou cerca de 10<sup>3</sup> policiais...</p>
+
+            <!-- Tabela de dados da operação -->
+            <h3>Balanço da Ação Policial (Dados Parciais)</h3>
+
+            <div class="responsive-table">
+                <table class="data-table">
+                    <caption>Resumo Parcial da Operação na Zona Oeste (26/11/2025)</caption>
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Ítem Coletado</th>
+                            <th colspan="2" class="merged-cells">Quantidade</th>
+                            <th rowspan="2">Status</th>
+                        </tr>
+                        <tr>
+                            <th>Estimada</th>
+                            <th>Confirmada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="align-left">Mandados de Prisão (Cumpridos)</td>
+                            <td class="align-center">20</td>
+                            <td class="align-center">15</td>
+                            <td class="status-success">Concluído (75%)</td>
+                        </tr>
+                        <tr>
+                            <td class="align-left">Armas de Fogo (Apreendidas)</td>
+                            <td class="align-center">12</td>
+                            <td class="align-center">9</td>
+                            <td class="status-warning">Em andamento</td>
+                        </tr>
+                        <tr>
+                            <td class="align-left">Veículos Roubados (Recuperados)</td>
+                            <td class="align-center">5</td>
+                            <td class="align-center">5</td>
+                            <td class="status-success">Concluído (100%)</td>
+                        </tr>
+                        <tr>
+                            <td class="align-left">Drogas (KG apreendidos)</td>
+                            <td class="align-center">150</td>
+                            <td class="align-center">60</td>
+                            <td class="status-danger">Dificuldade (40%)</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4" class="align-right">Dados atualizados às 14:30.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- Link para download de relatório PDF -->
+            <p>Para mais detalhes sobre as táticas utilizadas, você pode baixar o <a href="relatorio-tatico.pdf" download class="download-link">Relatório Tático Preliminar em PDF</a>.</p>
+
+            <p>Acompanhe mais informações em nossa página de <a href="contato.html">Contato e Envio de Denúncias</a>.</p>
+        </article>
+
+        <!-- Barra lateral com fontes e notícias relacionadas -->
+        <aside class="sidebar-article">
+            <section class="sources-section">
+                <h3>Fontes e Referências</h3>
+                <ul class="clean-list">
+                    <li><a href="http://www.policiacivil.rj.gov.br/" target="_blank" rel="noopener noreferrer" class="external-link">Site Oficial Polícia Civil RJ</a></li>
+                    <li><a href="https://g1.globo.com/rj/rio-de-janeiro/noticia/2025/11/25/policia-faz-operacao-contra-o-comando-vermelho-na-zona-oeste-do-rio.ghtml" target="_blank" rel="noopener noreferrer" class="external-link">Reportagem G1 Rio (Link Externo)</a></li>
+                    <li><a href="http://www.jornaldenoticias.com.br/artigos/economia-extorsao" target="_blank" rel="noopener noreferrer" class="external-link">Artigo: Economia da Extorsão em Comunidades</a></li>
+                </ul>
+            </section>
+
+            <section class="related-section">
+                <h3>Notícias Relacionadas</h3>
+                <ul class="clean-list">
+                    <li><a href="#">Tráfico de drogas no Sul Fluminense sofre revés.</a></li>
+                    <li><a href="#">Concurso da PM: novas datas de inscrição.</a></li>
+                </ul>
+            </section>
+        </aside>
+    </main>
+
+    <!-- Rodapé do site com políticas e direitos autorais -->
+    <footer id="contato">
+        <div class="container">
+            <p>&copy; 2025 Portal de Notícias. Todos os direitos reservados.</p>
+            <nav aria-label="Links de Políticas do Site">
+                <ul class="lista-horizontal">
+                    <li><a href="#">Termo de Uso</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,60 +1,163 @@
+<!-- Documento HTML do portal de notícias com comentários explicativos -->
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
+    <!-- Configurações básicas de codificação e responsividade -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal de Notícias</title>
-    <link rel="stylesheet" href="style.css">
-    </head>
+
+    <!-- Título exibido na aba do navegador -->
+    <title>Portal de Notícias - Fonte da sua Notícia Diária</title>
+
+    <!-- Importação de fontes externas do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Arquivo CSS principal do site -->
+    <link rel="stylesheet" href="style.css"> 
+</head>
 <body>
     
     <header>
         <div class="container">
-            <h1>Portal de Notícias</h1>
-            <p>A fonte da sua Notícia diária</p>
-            <nav>
+            <div class="logo-area">
+                <!-- Logo do site -->
+                <img src="logo-noticia.png" alt="Logo do Portal de Notícias, um N estilizado" class="logo-site">
+
+                <!-- Título do portal -->
+                <div class="header-text"> 
+                    <h1>Portal de Notícias</h1>
+                    <p>Fonte da sua Notícia diária</p>
+                </div>
+            </div>
+            
+            <!-- Menu principal com acessibilidade -->
+            <nav aria-label="Navegação Principal do Site">
                 <ul>
-                    <li><a href="#">Início</a></li>
-                    <li><a href="#">Notícia</a></li>
-                    <li><a href="#">Contato</a></li>
-                    
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="noticia.html">Notícia</a></li>
+                    <li><a href="contato.html">Contato</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+    
     <main class="container">
+        
+        <!-- Sessão de notícias em destaque -->
         <section id="destaques">
-            <h2>Últimas Notícias e Destaques</h2>
+            <h2>Destaque Principal</h2> 
+
             <article>
-                <img src="operacao-rj.webp" alt="Operação-rj" class="noticia-imagem">
-                <h3>Polícia faz operação contra o comando Vermelho na zona Oeste do Rio</h3>
+                <img src="operacao-rj.webp" alt="Viatura policial em operação no Rio de Janeiro" class="noticia-imagem">
+                <h3>Polícia faz operação contra o Comando Vermelho na Zona Oeste do Rio</h3>
                 <p>Investigações revelaram a existência de um sistema estruturado de domínio territorial, econômico e bélico instalado na Vila Kennedy; até o momento, duas pessoas morreram e duas foram baleadas</p>
-                <a href="#">Leia Mais</a>
+                <a href="#" class="leia-mais">Leia Mais</a>
             </article>
         </section>
 
+        <!-- Sessão com várias notícias secundárias -->
         <section id="noticias-secundarias">
-            <h2>Outras Notícia</h2>
+            <h2>Outras Notícias</h2> 
+
+            <!-- Cada notícia é um article -->
             <article>
-                <img src="profissionais-do-ibge--e3dbe977329c6865.jpg" alt="Proficional-IBGE" class="noticia-imagem">
-                <h3>Concurso do IBGE com mais de 9 mil vagas tem edital publicado;</h3>
-                <p>O Instituto Brasileiro de Geografia e Estatística (IBGE) publicou, nesta quarta-feira (19), o edital com as regras de seu novo concurso público que vai preencher 9.590 vagas temporárias de nível médio. Os detalhes das vagas foram divulgados no Diário Oficial da União desta quarta-feira (19).</p>
+                <img src="profissionais-do-ibge--e3dbe977329c6865.jpg" alt="Profissionais do IBGE trabalhando em campo" class="noticia-imagem">
+                <div> 
+                    <h3>Concurso do IBGE com mais de 9 mil vagas tem edital publicado</h3>
+                    <p>O Instituto Brasileiro de Geografia e Estatística (IBGE) publicou, nesta quarta-feira (19), o edital com as regras de seu novo concurso público que vai preencher 9.590 vagas temporárias de nível médio...</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
             </article>
+            
+            <article>
+                <img src="pedidos-de-imgração.webp" alt="Mãos segurando um documento de imigração" class="noticia-imagem">
+                <div>
+                    <h3>EUA suspendem todos os pedidos de imigração de 19 países</h3>
+                    <p>O governo Trump anunciou na terça-feira (2) a suspensão de todos os pedidos de imigração, incluindo os de green card e cidadania americana, apresentados por imigrantes de 19 países não europeus...</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
+            </article>
+            
+            <article>
+                <img src="Auto-Escola-foto-Agencia-Brasilia.webp" alt="CNH" class="noticia-imagem">
+                <div>
+                    <h3>CNH sem autoescola: especialistas alertam sobre impactos na segurança</h3>
+                    <p>Resolução que cria a CNH sem autoescola apresenta pontos críticos como a fiscalização de instrutores autônomos e dos veículos de aprendizagem...</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="251202-probreza-grupos-sociais-v2.avif" alt="Gráfico de pobreza no Brasil" class="noticia-imagem">
+                <div>
+                    <h3>Brasil chega aos menores níveis de pobreza e extrema pobreza da série histórica do IBGE</h3>
+                    <p>Em 2024, mais de 10 milhões de brasileiros deixaram essa condição. Avanço da renda dos mais pobres e programas sociais explicam o resultado...</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="my-family.avif" alt="Site pirata derrubado" class="noticia-imagem">
+                <div>
+                    <h3>My Family Cinema e BTV: cerco ao 'gatonet' derruba milhares de sites e apps piratas no Brasil</h3>
+                    <p>Duas operações, uma na Argentina e outra no Brasil, tiraram 558 serviços do ar desde a última quinta-feira (27), em desdobramentos de investigações que já derrubaram milhares de plataformas ilegais nos últimos meses...</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="mulheres-tecnologia.webp" alt="Mulheres ganham menos que homens" class="noticia-imagem">
+                <div>
+                    <h3>Mulheres têm mais barreiras e ganham menos que 80% dos salários de homens, aponta IBGE</h3>
+                    <p>Em 2024, apenas 49,1% das mulheres estava empregada, contra 68,8% dos homens. Idosos também ganharam espaço no mercado de trabalho e nível de ocupação dessa faixa etária chegou a 24,4%, o maior da série histórica.</p>
+                    <a href="#" class="leia-mais">Leia Mais</a>
+                </div>
+            </article>
+            
         </section>
-        
+
+        <!-- Barra lateral com vídeo, categorias e mais lidas -->
         <aside>
-            <h3>Publicidade / Links Relacionados</h3>
-            <ul>
-                <li>Anúncio de E-books</li>
-                <li>Mais lidas de semana</li>
-            </ul>
+            <section class="video-section">
+                <h3>Vídeo em Destaque</h3>
+                <iframe width="100%" height="200" src="https://www.youtube.com/embed/0rvxzLJt7x8" 
+                        title="Vídeo de destaque do YouTube" frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                </iframe>
+            </section>
+            
+            <section class="categorias-section">
+                <h3>Categorias</h3>
+                <ul class="lista-categorias">
+                    <li><a href="#" aria-label="Ver notícias da categoria Política">Política</a></li>
+                    <li><a href="#" aria-label="Ver notícias da categoria Economia">Economia</a></li>
+                    <li><a href="#" aria-label="Ver notícias da categoria Esportes">Esportes</a></li>
+                    <li><a href="#" aria-label="Ver notícias da categoria Tecnologia">Tecnologia</a></li>
+                    <li><a href="#" aria-label="Ver notícias da categoria Mundo">Mundo</a></li>
+                </ul>
+            </section>
+
+            <section class="mais-lidas-section">
+                <h3>Mais Lidas</h3>
+                <ol class="lista-mais-lidas">
+                    <li><a href="#">Polícia faz operação contra o Comando Vermelho na Zona Oeste do Rio</a></li>
+                    <li><a href="#">IBGE abre 9.590 vagas temporárias para concurso</a></li>
+                    <li><a href="#">EUA suspendem todos os pedidos de imigração de 19 países</a></li>
+                    <li><a href="#">Novas regras de aposentadoria em vigor</a></li>
+                    <li><a href="#">Dólar atinge a menor cotação do ano</a></li>
+                </ol>
+            </section>
         </aside>
 
     </main>
-    <footer>
+    
+    <!-- Rodapé do site -->
+    <footer id="contato">
         <div class="container">
             <p>&copy; 2025 Portal de Notícias. Todos os direitos reservados.</p>
-            <nav>
+
+            <!-- Links institucionais -->
+            <nav aria-label="Links institucionais do rodapé">
                 <ul>
                     <li><a href="#">Termo de Uso</a></li>
                     <li><a href="#">Política de Privacidade</a></li>
@@ -62,5 +165,6 @@
             </nav>
         </div>
     </footer>
-    </body>
+    
+</body>
 </html>

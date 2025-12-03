@@ -1,12 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <link rel="stylesheet" href="style.css">
+    <!-- Configurações básicas da página -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <!-- Título da aba -->
+    <title>Contato - Portal de Notícias</title>
+
+    <!-- Importação do arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Header com logo e menu de navegação -->
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <!-- Logo do site -->
+                <img src="logo-noticia.png" alt="Logo do Portal de Notícias, um N estilizado" class="logo-site">
+                
+                <!-- Nome do site e slogan -->
+                <div class="header-text"> 
+                    <h1>Portal de Notícias</h1>
+                    <p>Fonte da sua Notícia diária</p>
+                </div>
+            </div>
+            
+            <!-- Menu principal do site -->
+            <nav aria-label="Navegação Principal do Site">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="noticia.html">Notícia</a></li>
+                    <li><a href="contato.html" class="active" aria-current="page">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Área principal da página de contato -->
+    <main class="container contact-page">
+
+        <!-- Card com formulário de contato -->
+        <div class="card contact-form-card">
+            <h2>Envie sua Mensagem ou Denúncia</h2>
+            <p>Utilize o formulário abaixo para entrar em contato com nossa equipe de jornalismo. Todas as denúncias podem ser anônimas.</p>
+            
+            <!-- Formulário -->
+            <form action="/enviar-contato" method="post" class="contact-form">
+                
+                <!-- Campo nome -->
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+                
+                <!-- Campo email -->
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <!-- Campo telefone opcional -->
+                <div class="form-group">
+                    <label for="telefone">Telefone (Opcional)</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(18) 99999-9999" pattern="\([0-9]{2}\)\s?[0-9]{4,5}-[0-9]{4}">
+                    <small>Formato: (XX) XXXXX-XXXX</small>
+                </div>
+                
+                <!-- Seleção de assunto -->
+                <div class="form-group">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>Selecione um Assunto</option>
+                        <option value="denuncia">Denúncia Exclusiva</option>
+                        <option value="sugestao">Sugestão de Pauta</option>
+                        <option value="comercial">Contato Comercial</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+                
+                <!-- Tipo de contato: anônimo ou identificado -->
+                <div class="form-group radio-group">
+                    <label>Tipo de Contato:</label>
+                    <label><input type="radio" name="tipo_contato" value="anonimo" required> Anônimo (Não divulgar nome)</label>
+                    <label><input type="radio" name="tipo_contato" value="identificado"> Identificado (Com autorização)</label>
+                </div>
+
+                <!-- Campo para mensagem -->
+                <div class="form-group">
+                    <label for="mensagem">Mensagem / Relato</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem ou o detalhe da denúncia..." required></textarea>
+                </div>
+
+                <!-- Upload de arquivos -->
+                <div class="form-group file-group">
+                    <label for="anexo">Anexar Arquivo (Imagens, PDF)</label>
+                    <input type="file" id="anexo" name="anexo" accept="image/*, application/pdf">
+                </div>
+
+                <!-- Aceite dos termos -->
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <label for="termos">Eu aceito os <a href="#">Termos de Privacidade</a>. (Obrigatório)</label>
+                </div>
+                
+                <!-- Botão de envio -->
+                <button type="submit" class="btn btn-submit">Enviar Mensagem</button>
+            </form>
+        </div>
+
+        <!-- Card com horários de atendimento -->
+        <div class="card hours-card">
+            <h2>Horário de Atendimento</h2>
+            <p>Nossa equipe está disponível nos seguintes horários para contato direto e suporte.</p>
+            
+            <div class="responsive-table">
+                <!-- Tabela de horários -->
+                <table class="hours-table">
+                    <thead>
+                        <tr>
+                            <th>Dia da Semana</th>
+                            <th>Horário (Redação)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Segunda a Sexta</td>
+                            <td><span class="badge badge-open">08:00 - 18:00</span></td>
+                        </tr>
+                        <tr class="zebra-stripe">
+                            <td>Sábados</td>
+                            <td><span class="badge badge-limited">09:00 - 12:00</span></td>
+                        </tr>
+                        <tr>
+                            <td>Domingos e Feriados</td>
+                            <td><span class="badge badge-closed">Fechado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Informações de contato adicionais -->
+            <div class="info-contact-area">
+                <h3>Informações Adicionais</h3>
+                <address> 
+                    <p><strong>E-mail:</strong> <a href="mailto:contato@newsportal.com.br">contato@newsportal.com.br</a></p>
+                    <p><strong>Telefone:</strong> <a href="tel:+551899990000">+55 (18) 9999-0000</a></p>
+                    <p><strong>Endereço:</strong> Rua Dr. Taves - Centro, Osvaldo Cruz - SP.</p>
+                </address>
+            </div>
+        </div>
+
+    </main>
+    
+    <!-- Rodapé do site -->
+    <footer id="contato">
+        <div class="container">
+            <p>&copy; 2025 Portal de Notícias. Todos os direitos reservados.</p>
+
+            <!-- Links de políticas do site -->
+            <nav aria-label="Links de Políticas do Site">
+                <ul class="lista-horizontal">
+                    <li><a href="#">Termo de Uso</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
     
 </body>
 </html>
